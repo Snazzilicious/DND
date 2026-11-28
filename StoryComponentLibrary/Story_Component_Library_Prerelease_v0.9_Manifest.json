@@ -1,0 +1,42 @@
+{
+  "release": "Story Component Library — Complete Prerelease v0.9",
+  "status": "content-complete editorial prerelease; not independently playtested",
+  "cards": 469,
+  "new_full_cards": 393,
+  "preserved_first_release_cards": 76,
+  "historical_candidates": 504,
+  "card_links": 1407,
+  "gameplay_packet_examples": 12,
+  "files": [
+    {
+      "filename": "Story_Component_Library_Prerelease_v0.9.docx",
+      "bytes": 135826,
+      "sha256": "d6e7822bd0f080bb72c6cb0e7cbc173c5aec155823f0e8cea0cf4acfb707fc56"
+    },
+    {
+      "filename": "Story_Component_Library_Prerelease_v0.9.md",
+      "bytes": 303846,
+      "sha256": "3c760c7f1724d6cad07de905099a4b9f6acc61d41c9e8d55766ea50429134e5f"
+    },
+    {
+      "filename": "Story_Component_Library_Prerelease_v0.9.json",
+      "bytes": 638076,
+      "sha256": "8df44d749aecdfa5a1c5cf18f14c3ff74cf2698c8801003ccf401fc1165a81d9"
+    },
+    {
+      "filename": "Story_Component_Library_Prerelease_v0.9.csv",
+      "bytes": 225353,
+      "sha256": "67fb5d5218351f19f29088f633e6396f78b1707ec6ceef9a45ec1d8c46d17b1f"
+    },
+    {
+      "filename": "Story_Components_Master_Prerelease_v0.9.xlsx",
+      "bytes": 263285,
+      "sha256": "c1c14ef406c29d80319b2e74d4353242f210ac143f32940eceb80e76aff00794"
+    },
+    {
+      "filename": "Story_Component_Library_Prerelease_v0.9_Editorial_Notes.md",
+      "bytes": 1988,
+      "sha256": "b0d0f554792433ab4089f3dfe36bdf39910c613c3843635af3bc0956592bb1a6"
+    }
+  ]
+}

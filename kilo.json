@@ -1,0 +1,15 @@
+{
+  "$schema": "https://app.kilo.ai/config.json",
+  "provider": {
+    "ollama": {
+      "options": {
+        "baseURL": "http://localhost:11434/v1"
+      },
+      "models": {
+        "qwen2.5:1.5b": {
+          "name": "Qwen 2.5 1.5B (D&D)"
+        }
+      }
+    }
+  }
+}
