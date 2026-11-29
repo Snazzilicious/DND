@@ -1,5 +1,6 @@
-## Summary
+## Character Summary
 
+- Name: Northstar
 - Race/Class: Aasimar Warlock (Celestial) / Acolyte of Lathander
 - Aliases: Polaris
 - Features: Radiant/Necrotic resistance; Daily radiant wings (1 min)
@@ -59,4 +60,4 @@
 - Roamed world spreading light; joined HOG, went to Barze.
 - Barze vision of past war, castle, alternate name.
 - Received crystal fragment (+2 Cha, celestial detect, points to past).
-- Somoor dream: Lathander warns Far Realm noticed Barze; saw monstrosity card & black gate.
+- Sommoor dream: Lathander warns Far Realm noticed Barze; saw monstrosity card & black gate.
