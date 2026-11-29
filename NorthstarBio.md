@@ -8,11 +8,6 @@ Appearance: Blue tinted skin & luminous eyes
 Aliases: Polaris
 Interesting Features: Resistance to Radiant and Necrotic Damage. Once a day can channel radiant energy and sprout wings for 1 minute.
 
-History:
-    Has no memory of his origin.
-    He woke up one day from a dream in which Lathander commanded him to purge evil from this world.
-    
-    
 
 ## His story
 
@@ -35,11 +30,20 @@ Subbullets are suggestions, but not determined yet.
 5. Since then has been roaming around spreading Lathander's light, blessing the innocent and judging the guilty.
 
 
-### Redemption Arc
+### Planned Redemption Arc
+
+Over time details of what happened and how Northstar can be restored are revealed.
 
 1. Northstar's status and station may be restored, but only once he has earned them.
     - Such as by demonstrating just judgment in his mortal form.
-
+    - This could be an incremental process
+2. Northstar slowly discovers what has happened
+3. Northstar (incrementally) confronts his past
+4. There are several possible endings:
+    - Restoration: He returns to the celestial host, now worthy of his former station and capable of reforming the order from within.
+    - Renunciation: He declines his former station, choosing to remain among mortals and continue his work as Northstar.
+    - Sacrifice: He expends the power that would restore him to instead restore those who were lost because of his actions.
+    - Rebirth: He becomes a celestial again, but assumes a new name, a new purpose, and a new role distinct from his former existence.
 
 #### Narrative device: Summon Celestial
 
@@ -54,7 +58,7 @@ For example:
     * The celestial recognizes Northstar but regards him with contempt. It reluctantly obeys his commands.
     * "I obeyed you once before. I still bear the scars."
 * The Old Friend
-    *A celestial who once knew Northstar intimately is saddened that he does not recognize them.
+    * A celestial who once knew Northstar intimately is saddened that he does not recognize them.
     * "Of all the things you sacrificed that day, I never imagined you would forget us."
 * The Witness
     * A celestial reveals that Northstar's suffering was not merely the result of an enemy's actions.
@@ -66,6 +70,8 @@ For example:
     * A celestial who witnessed Northstar's final conversation with Lathander reveals the nature of his exile.
     * "You were not cast out, Northstar. You asked to be sent here."
 
+
+#### Narrative device: Former associates
 
 | Character | Narrative purpose |
 |--------|--------|
@@ -85,10 +91,23 @@ Northstar's patron is involved in his fall and redemption.
 - A celestial from the opposing side of the war believes Northstar is worthy of a second chance.
 
 
-### Possible Endings
+## Story so far
 
-There are several possible endings:
-- Restoration: He returns to the celestial host, now worthy of his former station and capable of reforming the order from within.
-- Renunciation: He declines his former station, choosing to remain among mortals and continue his work as Northstar.
-- Sacrifice: He expends the power that would restore him to instead restore those who were lost because of his actions.
-- Rebirth: He becomes a celestial again, but assumes a new name, a new purpose, and a new role distinct from his former existence.
+1. Northstar woke up one day on earth with no memory of how he got here. He only knows he serves Lathander.
+2. Since then he roamed the world spreding Lathander's light.
+3. He met up with HOG and went to Barze.
+4. At Barze Northstar had a vision of Lathander.
+	a. He saw a war from a long time ago involving himself and other celestials.
+	b. There was a "castle" of some sort, which Northstar recognized but couldn't name.
+	c. Some one called him by a different name.
+	d. A small crystal fragment dropped in front of him. As long as he holds it he gets
+		i. +2 cha
+		ii. detect magic for celestials, demons, devils
+		iii. it points in direction of forgotten past and reacts to elements of his past
+5. At Somoor Northstar had a dream
+	a. Lathander speaks
+	    i. Suspiscious so few people were at Barze
+	    ii. he who rules the far realm has noticed, and so have many others
+	    	* The "far realm" is the realm beyond the astral planes
+	b. Sees the monstrosity card
+	c. Sees a flash of the black gate
