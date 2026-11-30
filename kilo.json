@@ -1,5 +1,6 @@
 {
   "$schema": "https://app.kilo.ai/config.json",
+  "default_agent": "DM-bot",
   "provider": {
     "ollama": {
       "options": {
@@ -7,6 +8,9 @@
       },
       "models": {
         "qwen2.5:1.5b": {
+          "name": "Qwen 2.5 1.5B"
+        },
+        "qwen-kilo1": {
           "name": "Qwen 2.5 1.5B (D&D)"
         }
       }
