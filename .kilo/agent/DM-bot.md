@@ -3,7 +3,7 @@ description: D&D DM assistant for improvising, tracking HP/resources, and sessio
 mode: all
 model: google/gemini-3.5-flash-lite
 permission:
-  bash: allow
+  bash: ask
   edit: allow
   read: allow
 ---
